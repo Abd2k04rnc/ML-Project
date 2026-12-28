@@ -1,0 +1,15 @@
+# Dependencies for the PBL-III Academic Research Portal (demo_app.py)
+# and Faculty Demonstration Notebook (notebooks/PBL3_Faculty_Demo.ipynb)
+# Note: Only offline precomputed SAM outputs & pre-serialized .joblib models
+# are loaded at runtime; PyTorch/SAM checkpoint are not required to launch the demo.
+
+streamlit==1.67.0
+plotly==7.1.0
+pandas==3.0.5
+numpy==2.5.2
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib==1.6.0
+matplotlib==3.11.2
+pillow==12.3.0
+nbformat==5.11.1
